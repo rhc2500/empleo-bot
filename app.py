@@ -1,6 +1,3 @@
-from config import CIUDAD, PROFESION, INTERVALO
+from menu import mostrar_menu
 
-print("=== EMPLEOBOT ===")
-print(f"Ciudad: {CIUDAD}")
-print(f"Profesión: {PROFESION}")
-print(f"Buscar cada {INTERVALO} minutos")
+mostrar_menu()
